@@ -23,7 +23,6 @@
 4. После завершения установки необходимо убедиться, что все сервисы Redmine установлены и работают:
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami15.jpg)
 
-![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami16.jpg)
 5. Распаковываем скрипты плагина в папку C:\Bitnami\redmine-3.4.3-1\apps\redmine\htdocs\plugins\access_tickets :
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami17.jpg)
 6. Добавляем в значение переменной PATH путь к каталогу с интерпретатором Ruby:
