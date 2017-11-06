@@ -2,8 +2,11 @@
 
 1. Перейдем по ссылке https://bitnami.com/stack/redmine/installer и скачаем последнюю версию сборки Redmime от Bitnami версии 3.4.3-1 (в зависимости от номера версии необходимо указывать определенные имена каталогов, в том числе при выполнении команд):
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami1.jpg)
+
 2. Запускаем установочный файл и выбираем язык установки:
+
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami2.jpg)
+
 3. Дальнейший процесс установки заключается в основном на нажатии кнопки "Далее" с выборочным изменением не критичных параметров:
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami3.jpg)
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami4.jpg)
