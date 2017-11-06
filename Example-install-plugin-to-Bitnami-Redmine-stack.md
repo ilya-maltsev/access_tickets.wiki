@@ -29,8 +29,10 @@
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami18.jpg)
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami19.jpg)
 7. Выполняем в командной строке:
+```sh
 cd c:\Bitnami\redmine-3.4.3-1\apps\redmine\htdocs
 c:\Bitnami\redmine-3.4.3-1\ruby\bin\ruby.exe c:\Bitnami\redmine-3.4.3-1\ruby\bin\bundle exec rake redmine:plugins:migrate name=access_tickets RAILS_ENV=production
+```
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami20.jpg)
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami21.jpg)
 8. Путем запуска C:\Bitnami\redmine-3.4.3-1\manager-windows.exe проверяем, и перехода на вкладку "Manage Servers" выполняем перезапуск сервисов Redmine с помощью нажатия на кнопку "Restart All":
