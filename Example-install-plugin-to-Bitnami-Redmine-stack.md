@@ -1,4 +1,4 @@
-# Пример установки плагина для сборки BItnami Redmine 3.4.3 в ОС Windows
+# Пример установки плагина для сборки Bitnami Redmine 3.4.3 в ОС Windows
 
 1. Перейдем по ссылке https://bitnami.com/stack/redmine/installer и скачаем последнюю версию сборки Redmime от Bitnami версии 3.4.3-1 (в зависимости от номера версии необходимо указывать определенные имена каталогов, в том числе при выполнении команд):
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami1.jpg)
