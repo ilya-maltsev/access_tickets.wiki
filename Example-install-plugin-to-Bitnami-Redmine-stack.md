@@ -35,7 +35,7 @@ c:\Bitnami\redmine-3.4.3-1\ruby\bin\ruby.exe c:\Bitnami\redmine-3.4.3-1\ruby\bin
 ```
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami20.jpg)
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami21.jpg)
-8. Путем запуска C:\Bitnami\redmine-3.4.3-1\manager-windows.exe проверяем, и перехода на вкладку "Manage Servers" выполняем перезапуск сервисов Redmine с помощью нажатия на кнопку "Restart All":
+8. Путем запуска C:\Bitnami\redmine-3.4.3-1\manager-windows.exe и перехода на вкладку "Manage Servers" выполняем перезапуск сервисов Redmine с помощью нажатия на кнопку "Restart All":
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami22.jpg)
 9. Открываем домашнюю страницу Redmine в браузере по ссылке http://127.0.0.1:81/redmine/ и переходим на страницу "Администрирование":
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami23.jpg)
