@@ -43,6 +43,7 @@ c:\Bitnami\redmine-3.4.3-1\ruby\bin\ruby.exe c:\Bitnami\redmine-3.4.3-1\ruby\bin
 10. Далее переходим на страницу "Модули":
 
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami24.jpg)
+
 11. И нажимаем на ссылку "Настроить" в строке плагина "Access tickets":
 
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami26.jpg)
