@@ -39,9 +39,12 @@ c:\Bitnami\redmine-3.4.3-1\ruby\bin\ruby.exe c:\Bitnami\redmine-3.4.3-1\ruby\bin
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami22.jpg)
 9. Открываем домашнюю страницу Redmine в браузере по ссылке http://127.0.0.1:81/redmine/ и переходим на страницу "Администрирование":
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami23.jpg)
+
 10. Далее переходим на страницу "Модули":
+
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami24.jpg)
 11. И нажимаем на ссылку "Настроить" в строке плагина "Access tickets":
+
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami26.jpg)
-12. После нажатия на кнопку "Применить" будут созданы проект, трекеры, настраиваемые поля, статусы задач и группы пользователей необходимые для корректной работы плагина
+12. После нажатия на кнопку "Применить" будут созданы проект, трекеры, настраиваемые поля, статусы задач и группы пользователей необходимые для корректной работы плагина:
 ![](https://github.com/iymaltsev/access_tickets/blob/images/bitnami27.jpg)
