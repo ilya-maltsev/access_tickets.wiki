@@ -8,7 +8,7 @@ This plugin made for approving access requests and account access to some assets
 
 For any questions of this plugin (and for get full plugin version with access templates & simply approvement features, lists of expired access rights & etc) you can send email i.y.maltsev@yandex.ru
 
-### An example of installation and basic settings of the plug-in can be found [here]https://github.com/iymaltsev/access_tickets/wiki/Example-install-plugin-to-Bitnami-Redmine-stack).
+### An example of installation and basic settings of the plug-in can be found [here](https://github.com/iymaltsev/access_tickets/wiki/Example-install-plugin-to-Bitnami-Redmine-stack).
 
 ### Screenshots
 
