@@ -6,7 +6,7 @@ Access Request System is a tool for requesting and authorizing access to adminis
 
 This plugin made for approving access requests and account access to some assets such as websites, servers and other IT entities.
 
-For any questions of this plugin (and for get full plugin version with access templates & simply approvement features, lists of expired access rights & etc) you can send email ilya@maltsev.expert
+For any questions of this plugin you can create [issue](https://github.com/iymaltsev/access_tickets/issues)
 
 ### Installation
 
