@@ -42,8 +42,6 @@ rm -rf <redmine_root_directory>/plugins/access_tickets
 
 ![screenshot](http://www.redmine.org/attachments/download/17222/access_list.png)
 
-### Screenshots from extended version
-
 ![screenshot](http://www.redmine.org/attachments/download/17223/ex-access-templates.png)
 
 ![screenshot](http://www.redmine.org/attachments/download/17224/ex-access-by-template.png)
